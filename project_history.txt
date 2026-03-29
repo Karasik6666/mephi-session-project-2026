@@ -1,0 +1,7 @@
+    1  ls -l /data/mephi-web/
+    2  cat /data/mephi-web/index.html
+    3  echo "Hello from Student: M2551081" > /data/mephi-web/index.html
+    4  cat /data/mephi-web/index.html
+    5  curl http://localhost
+    6  curl http://192.168.1.100
+    7  history > ~/project_history.txt
